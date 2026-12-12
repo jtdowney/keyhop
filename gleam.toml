@@ -14,4 +14,4 @@ thirtytwo = ">= 1.0.0 and < 2.0.0"
 [dev-dependencies]
 birdie = ">= 2.0.1 and < 3.0.0"
 qcheck = ">= 1.0.4 and < 2.0.0"
-unitest = ">= 1.6.0 and < 2.0.0"
+unitest = ">= 2.0.0 and < 3.0.0"
